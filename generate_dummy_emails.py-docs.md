@@ -4,7 +4,7 @@ from faker import Faker
 from datetime import datetime
 ```
 
-- Imports the random, Faker, and datetime modules. Random will be used to generate random data, Faker will be used to generate fake names/emails, and - -- datetime will be used for timestamps.
+- Imports the random, Faker, and datetime modules. Random will be used to generate random data, Faker will be used to generate fake names/emails, and datetime will be used for timestamps.
 
 ```python
 def generate_dummy_emails(num_emails):
