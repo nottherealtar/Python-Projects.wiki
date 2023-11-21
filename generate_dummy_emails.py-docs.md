@@ -36,7 +36,6 @@ def log_emails_to_file(emails, filename):
       file.write(f"{email}\n")
 ```
 
-
 > Logs the list of emails to a file.
 
 - Opens the file in write mode
