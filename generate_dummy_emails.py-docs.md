@@ -59,4 +59,3 @@ if __name__ == "__main__":
 - Gets current timestamp
 - Calls log_emails_to_file to save to a file
 - Prints output
-```
