@@ -52,12 +52,11 @@ if __name__ == "__main__":
   main()
 ```
 
-```
-The main function:
+> The main function:
 
-Gets number of emails to generate from user
-Calls generate_dummy_emails
-Gets current timestamp
-Calls log_emails_to_file to save to a file
-Prints output
+- Gets number of emails to generate from user
+- Calls generate_dummy_emails
+- Gets current timestamp
+- Calls log_emails_to_file to save to a file
+- Prints output
 ```
